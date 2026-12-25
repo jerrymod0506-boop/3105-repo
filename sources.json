@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "sources": [
-    "repo.json"
+    "https://raw.githubusercontent.com/jerrymod0506-boop/3105-repo/main/repo.json"
   ]
 }
